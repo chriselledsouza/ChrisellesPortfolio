@@ -1,0 +1,264 @@
+/* ==========================================================================
+   R-Project.css
+   Responsive styling for Karavali Kitchen (and other project detail pages).
+   ========================================================================== */
+
+/* ==========================================================================
+1. SMALL LAPTOPS & LANDSCAPE TABLETS (max-width: 1199px)
+   ========================================================================== */
+@media screen and (max-width: 1199px) {
+  body {
+    padding: 28px 44px 24px;
+  }
+
+  .back-btn {
+    font-size: 34px;
+    padding: 8px 12px;
+  }
+
+  .page-box {
+    max-width: 980px;
+    margin: 0 auto;
+  }
+
+  .project-title {
+    font-size: 360%;
+    margin: 6px 0 36px;
+  }
+
+  .top-info {
+    gap: 32px;
+    margin-bottom: 56px;
+  }
+
+  .meta-grid {
+    width: 44%;
+    gap: 16px 24px;
+  }
+
+  .meta-label {
+    font-size: 36px;
+  }
+
+  .meta-value {
+    font-size: 18px;
+  }
+
+  .para-box {
+    width: 54%;
+    font-size: 17.5px;
+    line-height: 1.55;
+  }
+}
+
+/* ==========================================================================
+2. TABLETS - PORTRAIT & SMALL LANDSCAPE (max-width: 900px)
+   ========================================================================== */
+@media screen and (max-width: 900px) {
+  body {
+    padding: 24px 32px 24px;
+  }
+
+  .back-btn {
+    font-size: 30px;
+    padding: 6px 10px;
+  }
+
+  .project-title {
+    font-size: 300%;
+    margin: 6px 0 28px;
+  }
+
+  .top-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 44px;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    width: fit-content;
+    margin: 0 auto;
+    gap: 20px 44px;
+  }
+
+  .meta-item,
+  .tight-item {
+    width: auto;
+  }
+
+  .meta-label {
+    font-size: 32px;
+  }
+
+  .meta-value {
+    font-size: 17px;
+  }
+
+  .para-box {
+    width: 100%;
+    max-width: 680px;
+    font-size: 16.5px;
+    line-height: 1.58;
+  }
+
+  .gallery {
+    columns: 2;
+    column-gap: 18px;
+  }
+
+  .gallery img,
+  .full-img {
+    margin-bottom: 18px;
+  }
+}
+
+/* ==========================================================================
+3. MOBILE PHONES (max-width: 680px)
+   Dead-center 2x2 metadata grid + center-aligned title, paragraph & gallery
+   ========================================================================== */
+@media screen and (max-width: 680px) {
+  body {
+    padding: 18px 20px 24px;
+  }
+
+  .back-btn {
+    font-size: 28px;
+    padding: 4px 8px;
+  }
+
+  .page-box {
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .project-title {
+    font-size: 245%;
+    line-height: 1.1;
+    text-align: center;
+    margin: 8px 0 26px;
+  }
+
+  .top-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 36px;
+  }
+
+  /* Shrink-wrapped to content width so margin: 0 auto centers it symmetrically */
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    text-align: left;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    gap: 20px 42px;
+    padding: 0;
+    border: none;
+  }
+
+  .meta-item,
+  .tight-item {
+    width: auto;
+  }
+
+  .meta-label {
+    font-size: 31px;
+    margin-bottom: 4px;
+  }
+
+  .meta-value {
+    font-size: 16.5px;
+    line-height: 1.35;
+  }
+
+  /* Paragraph strictly center-aligned */
+  .para-box {
+    width: 100%;
+    font-size: 15.5px;
+    line-height: 1.55;
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  /* Single-column centered gallery */
+  .gallery {
+    columns: 1;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .gallery img,
+  .full-img {
+    width: 100%;
+    margin: 0 auto 18px;
+  }
+
+  /* FOOTER */
+  .section-break {
+    width: 90%;
+    height: 2.5px;
+    margin: 28px auto 22px;
+  }
+
+  .social-links {
+    gap: 26px;
+    margin-bottom: 12px;
+  }
+
+  .social-links a {
+    font-size: 28px;
+  }
+
+  .footer p {
+    font-size: 85%;
+  }
+}
+
+/* ==========================================================================
+4. SMALL MOBILE PHONES (max-width: 390px)
+   ========================================================================== */
+@media screen and (max-width: 390px) {
+  body {
+    padding: 14px 16px 20px;
+  }
+
+  .back-btn {
+    font-size: 25px;
+  }
+
+  .project-title {
+    font-size: 210%;
+  }
+
+  .meta-grid {
+    gap: 18px 28px;
+  }
+
+  .meta-label {
+    font-size: 27px;
+  }
+
+  .meta-value {
+    font-size: 15px;
+  }
+
+  .para-box {
+    font-size: 14.5px;
+  }
+
+  .social-links {
+    gap: 22px;
+  }
+
+  .social-links a {
+    font-size: 24px;
+  }
+}

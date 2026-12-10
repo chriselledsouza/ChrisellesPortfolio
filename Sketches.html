@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+@font-face {
+      font-family: 'Super Wonder';
+      src: url('fonts/SuperWonder.ttf') format('truetype');
+    }
+
+  h1, h2, h3, h4, h5, h6 {
+  font-weight: normal;
+}
+
+body {
+  background: #1C1720;
+  color: #bfa489;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #bfa489;
+  font-size: 40px;
+  padding: 2% 5%;
+  cursor: pointer;
+}
+
+.header {
+  text-align: center;
+  padding: 20px 20px 40px;
+}
+
+.header h1 {
+  font-family: 'Super Wonder', sans-serif;
+  margin: 0 0 10px;
+  font-size: 450%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  max-width: 1140px;
+  margin: 0 auto 68px;
+  padding: 0 28px;
+}
+
+.grid img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  cursor: pointer;
+  display: block;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+}
+
+.popup img {
+  max-width: 85vw;
+  max-height: 85vh;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  color: #bfa489;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 15px;
+  margin-top: -25px;
+}
+
+.social-links a {
+  color: #bfa489;
+  font-size: 35px; 
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: #868646;
+}
+
+.footer p {
+  font-size: 95%;
+  text-align: center;
+  margin: 0 0 2% 0;
+  font-weight: 500;
+}
+
+.section-break {
+  width: 85%;
+  border: none;
+  height: 3.5px;
+  background-color: #bfa489;
+  margin: 60px auto 4%;
+}
+
+</style>
+<link rel="stylesheet" href="R-Sketches.css">
+</head>
+<body>
+
+<button class="back-btn" onclick="history.back()">◀</button>
+
+<div class="header">
+  <h1>PENCIL SKETCHES</h1>
+</div>
+
+<div class="grid">
+  <img src="Projects/Medusa Sketch.jpg" alt="Medusa Sketch" onclick="openImg(this.src)">
+  <img src="Projects/Justice Sketch.jpg" alt="Justice Sketch" onclick="openImg(this.src)">
+  <img src="Projects/Moon Girl Sketch.jpg" alt="Moon Girl Sketch" onclick="openImg(this.src)">
+  <img src="Projects/Bottle Sketch.jpg" alt="Bottle Sketch" onclick="openImg(this.src)">
+  <img src="Projects/Skeleton Sketch.jpg" alt="Skeleton Sketch" onclick="openImg(this.src)">
+</div>
+
+<div class="popup" id="popup" onclick="this.style.display='none'">
+  <img id="full-img" alt="Expanded sketch">
+</div>
+
+<script src="Form.js"></script> 
+<hr class="section-break">
+
+<div class="footer">
+  <div class="social-links">
+    <a href="YOUR_INSTAGRAM_LINK" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="YOUR_BEHANCE_LINK" target="_blank"><i class="fa-brands fa-behance"></i></a>
+    <a href="YOUR_PINTEREST_LINK" target="_blank"><i class="fa-brands fa-pinterest-p"></i></a>
+    <a href="YOUR_LINKEDIN_LINK" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+  </div>
+  <p>©2026 chriselledsouza. All Rights Reserved</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+/* ==========================================================================
+   R-Sketches.css
+   Responsive styling for Sketches.html across laptops, tablets, and mobile
+   phones without altering the original desktop design.
+   ========================================================================== */
+
+/* ==========================================================================
+1. SMALL LAPTOPS & LANDSCAPE TABLETS (max-width: 1199px)
+   ========================================================================== */
+@media screen and (max-width: 1199px) {
+  .back-btn {
+    font-size: 34px;
+    padding: 20px 4%;
+  }
+
+  .header {
+    padding: 12px 20px 32px;
+  }
+
+  .header h1 {
+    font-size: 360%;
+  }
+
+  .grid {
+    gap: 28px;
+    max-width: 960px;
+    margin-bottom: 56px;
+    padding: 0 24px;
+  }
+}
+
+/* ==========================================================================
+2. TABLETS - PORTRAIT & SMALL LANDSCAPE (max-width: 900px)
+   Switches gallery from 3 columns to 2 columns
+   ========================================================================== */
+@media screen and (max-width: 900px) {
+  .back-btn {
+    font-size: 32px;
+    padding: 18px 28px;
+  }
+
+  .header {
+    padding: 8px 20px 28px;
+  }
+
+  .header h1 {
+    font-size: 300%;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 48px;
+    padding: 0 28px;
+  }
+
+  .popup {
+    z-index: 1000;
+  }
+
+  .popup img {
+    max-width: 90vw;
+    max-height: 82vh;
+  }
+
+  .section-break {
+    margin: 48px auto 34px;
+  }
+}
+
+/* ==========================================================================
+3. MOBILE PHONES (max-width: 680px)
+   Single-column stacked gallery
+   ========================================================================== */
+@media screen and (max-width: 680px) {
+  .back-btn {
+    font-size: 28px;
+    padding: 16px 20px;
+  }
+
+  .header {
+    padding: 4px 16px 22px;
+  }
+
+  .header h1 {
+    font-size: 235%;
+    line-height: 1.1;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 40px;
+    padding: 0 22px;
+  }
+
+  .popup {
+    z-index: 1000;
+    padding: 16px;
+  }
+
+  .popup img {
+    max-width: 92vw;
+    max-height: 80vh;
+  }
+
+  .section-break {
+    width: 88%;
+    height: 2.5px;
+    margin: 36px auto 26px;
+  }
+
+  .footer {
+    padding: 0 20px 24px;
+  }
+
+  .social-links {
+    gap: 26px;
+    margin-top: 0;
+    margin-bottom: 14px;
+  }
+
+  .social-links a {
+    font-size: 28px;
+  }
+
+  .footer p {
+    font-size: 85%;
+    margin: 0;
+  }
+}
+
+/* ==========================================================================
+4. SMALL MOBILE PHONES (max-width: 390px)
+   ========================================================================== */
+@media screen and (max-width: 390px) {
+  .back-btn {
+    font-size: 25px;
+    padding: 14px 16px;
+  }
+
+  .header h1 {
+    font-size: 200%;
+  }
+
+  .grid {
+    gap: 16px;
+    padding: 0 18px;
+  }
+
+  .social-links {
+    gap: 22px;
+  }
+
+  .social-links a {
+    font-size: 24px;
+  }
+}

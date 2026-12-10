@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WORK</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    @font-face {
+      font-family: 'Super Wonder';
+      src: url('fonts/SuperWonder.ttf') format('truetype');
+    }
+
+    body {
+      background-color: #EDD8C3;
+      color: #1C1720;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 120px 70px 24px;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 999;
+      background-color: #EDD8C3;
+      padding: 4px 0;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 10vw;
+      flex-wrap: wrap;
+      padding: 0;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      font-family: 'Super Wonder', sans-serif;
+      font-size: 40px;
+      color: #3E2D45;
+      letter-spacing: 0.05em;
+      transition: color 0.3s ease;
+    }
+
+    .navbar a:hover {
+      color: #868646;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-weight: normal;
+    }
+
+    /* BODY */
+    .section {
+      max-width: 1080px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .heading {
+      font-family: 'Super Wonder', sans-serif;
+      font-weight: normal;
+      font-size: 72px;
+      line-height: 76px;
+      color: #3E2D45;
+      margin: 8px 0 8px;
+    }
+
+    .sub-text {
+      font-size: 20px;
+      line-height: 28px;
+      margin: 0 auto 28px;
+    }
+
+    .sketch-row {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .card {
+      position: relative;
+      display: block;
+      overflow: hidden;
+      text-decoration: none;
+    }
+
+    .card.small {
+      width: 47%;
+      height: 236px;
+    }
+
+    .card.wide {
+      width: 100%;
+      height: 260px;
+      margin: 0 auto 30px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background-color: rgba(82, 65, 92, 0.82);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 30px 36px;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .card:hover .overlay {
+      opacity: 1;
+    }
+
+    .card.small .overlay {
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .card.wide .overlay {
+      align-items: center;
+      text-align: center;
+    }
+
+    .work-title {
+      font-family: 'Super Wonder', sans-serif;
+      font-weight: normal;
+      color: #F6ECE0;
+      line-height: 1.05;
+    }
+
+    .card.small .work-title {
+      font-size: 44px;
+      margin-bottom: 18px;
+    }
+
+    .card.wide .work-title {
+      font-size: 46px;
+      margin-bottom: 6px;
+    }
+
+    .view-btn {
+      position: relative;
+      z-index: 2;
+      display: inline-block;
+      border: 2px solid #F6ECE0;
+      border-radius: 30px;
+      padding: 9px 38px;
+      color: #F6ECE0;
+      font-size: 16px;
+      letter-spacing: 0.5px;
+      text-decoration: none;
+      background-color: transparent;
+      transition: background-color 0.2s ease;
+    }
+
+    .card .overlay .view-btn:hover {
+      background-color: rgba(246, 236, 224, 0.35);
+    }
+
+    .work-desc {
+      color: #F6ECE0;
+      font-size: 18px;
+    }
+
+    .section-break {
+      width: 85%;
+      height: 3px;
+      background-color: #3E2D45;
+      margin: 40px auto 34px;
+    }
+
+    /* FOOTER */
+    .footer {
+      text-align: center;
+      color: #3E2D45;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 35px;
+      margin-bottom: 14px;
+    }
+
+    .social-links a {
+      color: #3E2D45;
+      font-size: 35px; 
+      text-decoration: none;
+    }
+
+    .social-links a:hover {
+      color: #868646;
+    }
+
+    .footer p {
+      font-size: 15px;
+      text-align: center;
+      margin: 0;
+      font-weight: 500;
+    }
+  </style>
+
+  <!-- SEPARATE RESPONSIVE STYLESHEET -->
+  <link rel="stylesheet" href="R-Work.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <!-- HAMBURGER NAVMENU -->
+    <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul id="navMenu">
+      <li><a href="index.html#home">HOME</a></li>
+      <li><a href="index.html#work">WORK</a></li>
+      <li><a href="index.html#service">SERVICE</a></li>
+      <li><a href="index.html#contact">CONTACT</a></li>
+    </ul>
+  </nav> 
+
+  <!-- SKETCHBOOK -->
+  <div class="section">
+    <div class="heading">SKETCHBOOK</div>
+    <div class="sub-text">Just some things I've enjoyed making along the way!</div>
+
+    <div class="sketch-row">
+      <div class="card small">
+        <img src="Projects/Skeleton Sketch.jpg" alt="Sketch 1">
+        <div class="overlay">
+          <div class="work-title">PENCIL SKETCHES</div>
+          <a href="Sketches.html" class="view-btn">VIEW MORE</a>
+        </div>
+      </div>
+
+      <div class="card small">
+        <img src="Projects/Typ Insta Post-05.jpg" alt="Sketch 2">
+        <div class="overlay">
+          <div class="work-title">TYPOGRAPHIC POSTERS</div>
+          <a href="Typography.html" class="view-btn">VIEW MORE</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-break"></div>
+
+  <!-- PROJECTS -->
+  <div class="section">
+    <div class="heading">PROJECTS</div>
+    <br>
+
+    <a href="CarlFred.html" class="card wide">
+      <img src="Projects/With Glasses.png" alt="Project 1">
+      <div class="overlay">
+        <div class="work-title">CARL FREDRICKSEN</div>
+        <div class="work-desc">Clay sculpture made as a birthday gift for my grandfather</div>
+      </div>
+    </a>
+
+    <a href="KaravaliKitchen.html" class="card wide">
+      <img src="Projects/Main Mural.jpg" alt="Project 2">
+      <div class="overlay">
+        <div class="work-title">KARAVALI KITCHEN</div>
+        <div class="work-desc">Hypothetical kitchen branding inspired by coastal Karnataka</div>
+      </div>
+    </a>
+
+    <a href="SpiceyRicey.html" class="card wide">
+      <img src="Projects/Wall E.jpg" alt="Project 3">
+      <div class="overlay">
+        <div class="work-title">SPICEY RICEY</div>
+        <div class="work-desc">Sustainable lamp made using rice husk</div>
+      </div>
+    </a>
+
+    <a href="StillLife.html" class="card wide">
+      <img src="Projects/Painting.jpg" alt="Project 4">
+      <div class="overlay">
+        <div class="work-title">STILL LIFE</div>
+        <div class="work-desc">Digital still life study exploring light, shadows and form</div>
+      </div>
+    </a>
+
+    <a href="Edibl.html" class="card wide">
+      <img src="Projects/Wheel.jpg" alt="Project 5">
+      <div class="overlay">
+        <div class="work-title">EDIBL</div>
+        <div class="work-desc">Beginner baking support system that helps new bakers fix mistakes with confidence</div>
+      </div>
+    </a>
+  </div>
+
+  <div class="section-break"></div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="social-links">
+      <a href="YOUR_INSTAGRAM_LINK" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="YOUR_BEHANCE_LINK" target="_blank"><i class="fa-brands fa-behance"></i></a>
+      <a href="YOUR_PINTEREST_LINK" target="_blank"><i class="fa-brands fa-pinterest-p"></i></a>
+      <a href="YOUR_LINKEDIN_LINK" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <p>©2026 chriselledsouza. All Rights Reserved</p>
+  </div>
+
+  <!-- HAMBURGER NAVMENU SCRIPT -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const hamburgerBtn = document.getElementById('hamburgerBtn');
+      const navMenu = document.getElementById('navMenu');
+
+      hamburgerBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = navMenu.classList.toggle('active');
+        hamburgerBtn.classList.toggle('active', isOpen);
+        hamburgerBtn.setAttribute('aria-expanded', isOpen);
+      });
+
+      navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navMenu.classList.remove('active');
+          hamburgerBtn.classList.remove('active');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!navMenu.contains(e.target) && !hamburgerBtn.contains(e.target)) {
+          navMenu.classList.remove('active');
+          hamburgerBtn.classList.remove('active');
+          hamburgerBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

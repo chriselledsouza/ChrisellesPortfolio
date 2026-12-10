@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomePage</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+@font-face {
+      font-family: 'Super Wonder';
+      src: url('fonts/SuperWonder.ttf') format('truetype');
+    }
+
+html, body {
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  background-color: #EDD8C3;
+  padding: 0.2%;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 10vw;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  text-decoration: none;
+  font-family: 'Super Wonder', sans-serif;
+  font-size: 250%; 
+  color: #3E2D45;
+  letter-spacing: 0.05em;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #868646;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: normal;
+}
+
+/* COVER PAGE */
+.background-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 0;
+    overflow: hidden;
+    scroll-margin-top: 0;
+}
+
+.background-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.girl {
+  position: absolute;
+  bottom: 31%;
+  right: 0;
+  z-index: 6;
+  transform: translateX(51%);
+  transition: transform 0.3s ease;
+}
+
+.girl:hover {
+  transform: translateX(22%);
+}
+
+.girl a {
+  display: block;
+  text-decoration: none;
+}
+
+.girl img {
+  display: block;
+  height: 77vh;
+}
+
+/* WORK SECTION */
+.work-section {
+  position: relative;
+  margin-top: 130svh;
+  width: 100%;
+  background-color: #EDD8C3;
+  padding: calc(2.5% + 10px) 0 2%;
+  overflow: hidden;
+  text-align: center;
+  z-index: 1;
+}
+
+.work-track {
+  display: flex;
+  gap: 1.5vw;
+  padding-right: 1.5vw;
+  width: max-content;
+  will-change: transform;
+  animation: scrollRow 15s linear infinite;
+}
+
+@keyframes scrollRow {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.work-card {
+  position: relative;
+  display: block;
+  flex: 0 0 auto;
+  width: 26vw;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.work-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.work-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(62, 45, 69, 0.75);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2%;
+  padding: 10%;
+  box-sizing: border-box;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.work-card:hover .work-overlay {
+  opacity: 1;
+}
+
+.work-card:hover {
+  transform: translateY(-10px);
+  z-index: 5;
+}
+
+.work-overlay p {
+  font-family: 'Super Wonder', sans-serif;
+  font-size: 300%;
+  color: #EFE0CE;
+  line-height: 1.1;
+  text-align: left;
+  margin: 0;
+  padding: 30% 5% 5% 5%;
+}
+
+/* Updated to target the <a> VIEW MORE button directly */
+.work-overlay a {
+  display: inline-block;
+  text-decoration: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 75%;
+  letter-spacing: 0.1em;
+  color: #EFE0CE;
+  background: transparent;
+  border: 1.5px solid #EFE0CE;
+  border-radius: 999px;
+  padding: 3.5% 11%;
+  cursor: pointer;
+}
+
+.work-overlay a:hover {
+  background-color: #efe0ce1c;
+}
+
+.long-btn {
+  display: inline-block;
+  width: 28%;
+  min-width: 220px;
+  margin-top: 3%;
+  padding: 1.2% 2%;
+  text-decoration: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 85%;
+  letter-spacing: 0.12em;
+  color: #EFE0CE;
+  background-color: #3E2D45;
+  border-radius: 6px;
+  transition: background-color 0.25s ease;
+}
+
+.long-btn:hover {
+  background-color: #868646;
+}
+
+.section-break {
+  width: 85%;
+  border: none;
+  height: 3.5px;
+  background-color: #3E2D45;
+  margin: 4% auto;
+}
+
+/* SERVICE */
+.create-section {
+  padding: 0% 6%;
+  color: #3E2D45;
+}
+
+.create-box {
+  max-width: 980px;
+  margin: 0 auto; 
+}
+
+.create-box h2 {
+  font-family: 'Super Wonder', sans-serif;
+  font-size: 450%;
+  letter-spacing: 0.02em;
+  line-height: 1.05;
+  margin-bottom: 2%;
+}
+
+.create-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 9%;
+  row-gap: 4.5vw;
+}
+
+.create-top {
+  display: flex;
+  align-items: center;
+  gap: 4%;
+  margin-bottom: 0;
+}
+
+.create-top img {
+  width: 6.2vw;
+  min-width: 59px;
+  max-width: 93px;
+  height: auto;
+  flex-shrink: 0;
+  display: block;
+}
+
+.create-top h3 {
+  font-family: 'Super Wonder', sans-serif;
+  font-size: 250%;
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
+
+.create-item p {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 130%;
+  line-height: 1.30;
+  margin: 0%;
+}
+
+/* CONTACT */
+.contact-section {
+  background-color: #EDD8C3;
+  padding: 2% 8%;
+  color: #3E2D45;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-family: 'Super Wonder', sans-serif;
+  font-size: 450%;
+  margin: 0 0 1.5%;
+}
+
+.contact-sub,
+.contact-email {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 150%;
+  margin: 0 auto 2%;
+  color: black;
+}
+
+.contact-email {
+  margin-bottom: 4.5%;
+}
+
+.contact-email a {
+  color: #3E2D45;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.req {
+  color: red;
+}
+
+.contact-row {
+  max-width: 900px;
+  height: 65vh;
+  min-height: 440px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  text-align: left;
+}
+
+.contact-left {
+  width: 40%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-left: 9%;
+}
+
+#contactForm {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-left label {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 95%;
+  margin-bottom: 1%;
+  color: black;
+  font-weight: 500;
+}
+
+.contact-left input,
+.contact-left textarea {
+  width: 100%;
+  background: transparent;
+  border: 2px solid #3E2D45;
+  border-radius: 8px;
+  padding: 2% 3%;
+  margin-bottom: 3.5%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 100%;
+  color: #3E2D45;
+  box-sizing: border-box;
+}
+
+.contact-left textarea {
+  flex: 1;
+  border-radius: 14px;
+  resize: none;
+}
+
+.contact-left button {
+  width: 60%;
+  padding: 3%;
+  background-color: #3E2D45;
+  color: #EDD8C3;
+  border: none;
+  border-radius: 8px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 95%;
+  cursor: pointer;
+}
+
+.contact-left button:hover {
+  background-color: #868646;
+}
+
+.form-status {
+  display: none;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 115%;
+  padding: 6%;
+  box-sizing: border-box;
+}
+
+.contact-right {
+  width: 46%;
+  height: 100%;
+}
+
+.contact-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transform: scale(1.12);
+}
+
+.contact-left input:focus,
+.contact-left textarea:focus {
+  outline: none;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  color: #3E2D45;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 15px;
+  margin-top: -25px;
+}
+
+.social-links a {
+  color: #3E2D45;
+  font-size: 35px; 
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: #868646;
+}
+
+.footer p {
+  font-size: 95%;
+  text-align: center;
+  margin: 0 0 2% 0;
+  font-weight: 500;
+}
+</style>
+
+<!-- CSS STYLING RESPONSIVE -->
+<link rel="stylesheet" href="R-HomePage.css">
+<link rel="stylesheet" href="Responsive.css">
+
+</head>
+<body style="margin: 0%; background-color: #EDD8C3;">
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <ul id="navMenu">
+    <li><a href="#home">HOME</a></li>
+    <li><a href="#work">WORK</a></li>
+    <li><a href="#service">SERVICE</a></li>
+    <li><a href="#contact">CONTACT</a></li>
+  </ul>
+</nav>
+
+<!-- COVER PAGE -->
+<div class="background-container" id="home">
+    <img src="Portfolio/Portfolio Cover w Text.jpg" alt="Background">
+
+    <div class="girl">
+      <a href="AboutMe.html" id="girlLink">
+        <img src="Portfolio/Me no Borders.png" alt="Chriselle waving">
+      </a>
+    </div>       
+</div>
+
+<!-- WORK SECTION -->
+<section class="work-section" id="work">
+
+  <div class="work-track">
+
+    <!-- PROJECT 1 -->
+    <div class="work-card">
+      <img src="Projects/With Glasses.png" alt="Project 1">
+      <div class="work-overlay">
+        <p>CARL FREDRICKSEN</p>
+        <a href="CarlFred.html">VIEW MORE</a>
+      </div>
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="work-card">
+      <img src="Projects/Main Mural.jpg" alt="Project 2">
+      <div class="work-overlay">
+        <p>KARAVALI KITCHEN</p>
+        <a href="KaravaliKitchen.html">VIEW MORE</a>
+      </div>
+    </div>
+
+    <!-- PROJECT 3 -->
+    <div class="work-card">
+      <img src="Projects/Wall E.jpg" alt="Project 3">
+      <div class="work-overlay">
+        <p>SPICEY RICEY</p>
+        <a href="SpiceyRicey.html">VIEW MORE</a>
+      </div>
+    </div>
+
+    <!-- PROJECT 4 -->
+    <div class="work-card">
+      <img src="Projects/Painting.jpg" alt="Project 4">
+      <div class="work-overlay">
+        <p>STILL LIFE</p>
+        <a href="StillLife.html">VIEW MORE</a>
+      </div>
+    </div>
+
+    <!-- DUPLICATE FOR INFINITE SCROLL (Keep hrefs matching above) -->
+    <div class="work-card" aria-hidden="true">
+      <img src="Projects/With Glasses.png" alt="Project 1">
+      <div class="work-overlay">
+        <p>CARL FREDRICKSEN</p>
+        <a href="CarlFred.html" tabindex="-1">VIEW MORE</a>
+      </div>
+    </div>
+
+    <div class="work-card" aria-hidden="true">
+      <img src="Projects/Main Mural.jpg" alt="Project 2">
+      <div class="work-overlay">
+        <p>KARAVALI KITCHEN</p>
+        <a href="KaravaliKitchen.html" tabindex="-1">VIEW MORE</a>
+      </div>
+    </div>
+
+    <div class="work-card" aria-hidden="true">
+      <img src="Projects/Wall E.jpg" alt="Project 3">
+      <div class="work-overlay">
+        <p>SPICEY RICEY</p>
+        <a href="SpiceyRicey.html" tabindex="-1">VIEW MORE</a>
+      </div>
+    </div>
+
+    <div class="work-card" aria-hidden="true">
+      <img src="Projects/Painting.jpg" alt="Project 4">
+      <div class="work-overlay">
+        <p>STILL LIFE</p>
+        <a href="StillLife.html" tabindex="-1">VIEW MORE</a>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="Work.html" class="long-btn">VIEW MORE</a>
+
+</section>
+<hr class="section-break">
+
+<!-- SERVICE -->
+<section class="create-section" id="service">
+  <div class="create-box">
+    <h2>WHAT CAN I CREATE?</h2>
+
+    <div class="create-grid">
+
+      <div class="create-item">
+        <div class="create-top">
+          <img src="Portfolio/Portfolio icons-01.png" alt="Branding icon">
+          <h3>Branding & Visual<br>Identity</h3>
+        </div>
+        <p>Logo design • Brand identity systems • Brand stationery • Packaging design</p>
+      </div>
+
+      <div class="create-item">
+        <div class="create-top">
+          <img src="Portfolio/Portfolio icons-03.png" alt="Graphic design icon">
+          <h3>Graphic Design &<br>Layouts</h3>
+        </div>
+        <p>Posters • Brochures & Pamphlets • Magazine & Newspaper Layouts • Books • Infographics & Visual Guides</p>
+      </div>
+
+      <div class="create-item">
+        <div class="create-top">
+          <img src="Portfolio/Portfolio icons-02.png" alt="Children's book illustration icon">
+          <h3>Children’s book<br>Illustration</h3>
+        </div>
+        <p>Illustrated children’s books • Book covers • Character design</p>
+      </div>
+
+      <div class="create-item">
+        <div class="create-top">
+          <img src="Portfolio/Portfolio icons-04.png" alt="Typography icon">
+          <h3>Typography &<br>Lettering</h3>
+        </div>
+        <p>Custom typeface • Experimental typography • Typographic posters</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<br>
+<hr class="section-break">
+
+<!-- CONTACT -->
+<div class="contact-section" id="contact">
+  <h2>LET’S WORK TOGETHER</h2>
+  <p class="contact-sub">Every good idea starts somewhere. Maybe this is where yours begins.</p>
+  <p class="contact-email" style="font-size: 130%;">Reach me at <a href="mailto:chriselled2k6@gmail.com">chriselled2k6@gmail.com</a> or leave a message below!</p>
+
+  <div class="contact-row">
+
+    <div class="contact-left">
+      <form id="contactForm" action="https://formsubmit.co/ajax/chriselled2k6@gmail.com" method="POST">
+        <label>Name <span class="req">*</span></label>
+        <input type="text" name="name" required>
+
+        <label>Email Address <span class="req">*</span></label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" id="phoneInput" inputmode="numeric">
+
+        <label>Message <span class="req">*</span></label>
+        <textarea name="message" required></textarea>
+
+        <button type="submit">SUBMIT</button>
+      </form>
+
+      <div id="formStatus" class="form-status"></div>
+    </div>
+
+    <div class="contact-right">
+      <img src="Portfolio/Form Portfolio.png" alt="Illustration">
+    </div>
+
+  </div>
+</div>
+<script src="Form.js"></script>
+<hr class="section-break">
+
+<!-- FOOTER -->
+<div class="footer">
+  <div class="social-links">
+    <a href="YOUR_INSTAGRAM_LINK" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="YOUR_BEHANCE_LINK" target="_blank"><i class="fa-brands fa-behance"></i></a>
+    <a href="YOUR_PINTEREST_LINK" target="_blank"><i class="fa-brands fa-pinterest-p"></i></a>
+    <a href="YOUR_LINKEDIN_LINK" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+  </div>
+  <p>©2026 chriselledsouza. All Rights Reserved</p>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navMenu = document.getElementById('navMenu');
+    const navLinks = navMenu.querySelectorAll('a');
+
+    hamburgerBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = navMenu.classList.toggle('active');
+      hamburgerBtn.classList.toggle('active', isOpen);
+      hamburgerBtn.setAttribute('aria-expanded', isOpen);
+    });
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+        hamburgerBtn.classList.remove('active');
+        hamburgerBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!navMenu.contains(e.target) && !hamburgerBtn.contains(e.target)) {
+        navMenu.classList.remove('active');
+        hamburgerBtn.classList.remove('active');
+        hamburgerBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

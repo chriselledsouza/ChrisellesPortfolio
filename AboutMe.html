@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+@font-face {
+  font-family: 'Super Wonder';
+  src: url('fonts/SuperWonder.ttf') format('truetype');
+}
+
+body {
+  background-color: #EDD8C3;
+  color: #1C1720;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 36px 70px 12px;
+  overflow-x: hidden;
+}
+
+/* Smooth slide-in from left when triggered */
+@keyframes slideInFromLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.page-slide-left {
+  animation: slideInFromLeft 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.back-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: none;
+  border: none;
+  color: #3E2D45;
+  font-size: 40px;
+  padding: 1% 2%;
+  cursor: pointer;
+  transition: color 0.3s ease, transform 0.25s ease;
+}
+
+.back-btn:hover {
+  color: #868646;
+  transform: translateX(-4px);
+}
+
+.main-area, .icon-box {
+  display: flex;
+  align-items: center;
+}
+
+.main-area {
+  justify-content: center;
+  gap: 85px;
+  max-width: 1220px;
+  margin: 0 auto;
+}
+
+.photo-arch {
+  width: 400px;
+  height: 520px;
+  border-radius: 210px 210px 0 0;
+  overflow: hidden;
+  background-color: #EDD8C3;
+}
+
+.photo-arch img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.right-side {
+  width: 660px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.heading {
+  width: 100%;
+  font-family: 'Super Wonder', sans-serif;
+  font-weight: normal;
+  color: #3E2D45;
+}
+
+.big {
+  font-size: 62px;
+  margin-bottom: 2px;
+}
+
+.small {
+  font-size: 27px;
+  margin-top: 6px;
+}
+
+.text-block {
+  width: 100%;
+  font-size: 19px;
+  line-height: 1.55;
+}
+
+.icon-box {
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 2.5px solid #3E2D45;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 28px;
+  color: #3E2D45;
+}
+
+.figma-box {
+  font-size: 44px;
+  margin-left: 6px;
+  color: #3E2D45;
+}
+
+/* FOOTER */
+.section-break {
+  width: 85%;
+  border: none;
+  height: 3.5px;
+  background-color: #3E2D45;
+  margin: 4% auto;
+}
+
+.footer {
+  text-align: center;
+  color: #3E2D45;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  margin-bottom: 15px;
+  margin-top: -25px;
+}
+
+.social-links a {
+  color: #3E2D45;
+  font-size: 35px; 
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: #868646;
+}
+
+.footer p {
+  font-size: 95%;
+  text-align: center;
+  margin: 0 0 2% 0;
+  font-weight: 500;
+}
+
+</style>
+<link rel="stylesheet" href="R-AboutMe.css">
+</head>
+<body>
+
+  <a href="Portfolio.html" class="back-btn" id="backLink" aria-label="Go back">◀</a>
+
+  <div class="main-area">
+
+    <div class="photo-arch">
+      <img src="Portfolio/My pic.png" alt="Chriselle D'souza">
+    </div>
+
+    <div class="right-side">
+      <div class="heading big">HEY THERE!</div>
+
+      <div class="text-block">
+        I'm Chriselle D'souza, a communication design student based in Mumbai. My love for being creative probably started with the endless animations I watched, the little cards and crafty things I'd make as a kid, and the many artworks I loved looking at.
+      </div>
+
+      <div class="text-block">
+        I love coming up with ideas, playing around with concepts and bringing them to life through my designs. I'm actually more of a digital person, especially when it comes to illustration and graphics, but of course I also love a little hands-on art and craft too.
+      </div>
+
+      <div class="text-block">
+        And when I'm not designing? I'm probably singing!
+      </div>
+
+      <div class="heading small">WHAT I WORK WITH BEST</div>
+
+      <div class="icon-box">Ai</div>
+      <div class="icon-box">Ps</div>
+      <div class="icon-box">Id</div>
+      <div class="figma-box"><i class="fa-brands fa-figma"></i></div>
+    </div>
+
+  </div>
+
+  <hr class="section-break">
+
+  <div class="footer">
+    <div class="social-links">
+      <a href="YOUR_INSTAGRAM_LINK" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      <a href="YOUR_BEHANCE_LINK" target="_blank"><i class="fa-brands fa-behance"></i></a>
+      <a href="YOUR_PINTEREST_LINK" target="_blank"><i class="fa-brands fa-pinterest-p"></i></a>
+      <a href="YOUR_LINKEDIN_LINK" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+    <p>©2026 chriselledsouza. All Rights Reserved</p>
+  </div>
+
+  <script src="Form.js"></script>
+
+</body>
+</html>

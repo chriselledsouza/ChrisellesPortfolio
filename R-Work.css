@@ -1,0 +1,363 @@
+/* ==========================================================================
+   R-Work.css
+   Responsive styling for Work.html across laptops, tablets, and mobile phones
+   without altering the original desktop layout.
+   ========================================================================== */
+
+/* Base hidden state for mobile hamburger button on desktop */
+.hamburger {
+  display: none;
+}
+
+/* ==========================================================================
+1. SMALL LAPTOPS & LANDSCAPE TABLETS (max-width: 1199px)
+   ========================================================================== */
+@media screen and (max-width: 1199px) {
+  body {
+    padding: 104px 44px 24px;
+  }
+
+  .navbar {
+    padding: 6px 0;
+  }
+
+  .navbar ul {
+    gap: 7vw;
+    margin: 0;
+  }
+
+  .navbar a {
+    font-size: 32px;
+  }
+
+  .section {
+    max-width: 920px;
+  }
+
+  .heading {
+    font-size: 60px;
+    line-height: 64px;
+  }
+
+  .sub-text {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  .sketch-row {
+    gap: 28px;
+  }
+
+  .card.small {
+    width: 48%;
+    height: 215px;
+  }
+
+  .card.wide {
+    height: 235px;
+    margin-bottom: 24px;
+  }
+
+  .card.small .work-title {
+    font-size: 36px;
+    margin-bottom: 14px;
+  }
+
+  .card.wide .work-title {
+    font-size: 38px;
+  }
+}
+
+/* ==========================================================================
+2. TABLETS - PORTRAIT & SMALL LANDSCAPE (max-width: 900px)
+   Keeps sketchbook cards side-by-side, scaled cleanly
+   ========================================================================== */
+@media screen and (max-width: 900px) {
+  body {
+    padding: 92px 30px 20px;
+  }
+
+  .navbar ul {
+    gap: 6vw;
+  }
+
+  .navbar a {
+    font-size: 28px;
+  }
+
+  .heading {
+    font-size: 50px;
+    line-height: 54px;
+  }
+
+  .sub-text {
+    font-size: 16.5px;
+    line-height: 24px;
+    margin-bottom: 22px;
+  }
+
+  .sketch-row {
+    gap: 20px;
+  }
+
+  .card.small {
+    width: 48.5%;
+    height: 195px;
+  }
+
+  .card.wide {
+    height: 210px;
+    margin-bottom: 20px;
+  }
+
+  .overlay {
+    padding: 20px 24px;
+  }
+
+  .card.small .work-title {
+    font-size: 30px;
+    margin-bottom: 12px;
+  }
+
+  .card.wide .work-title {
+    font-size: 32px;
+  }
+
+  .view-btn {
+    padding: 7px 26px;
+    font-size: 14px;
+  }
+
+  .work-desc {
+    font-size: 15.5px;
+  }
+
+  .section-break {
+    margin: 34px auto 28px;
+  }
+}
+
+/* ==========================================================================
+3. MOBILE PHONES (max-width: 680px)
+   Single-column stacked cards + always-visible touch-friendly overlays
+   ========================================================================== */
+@media screen and (max-width: 680px) {
+  body {
+    padding: 76px 20px 24px;
+  }
+
+  /* HAMBURGER NAVMENU (Left-aligned) */
+  .navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    min-height: 54px;
+    box-shadow: 0 2px 10px rgba(62, 45, 69, 0.08);
+  }
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 28px;
+    height: 20px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1001;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #3E2D45;
+    border-radius: 3px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    transform-origin: center;
+  }
+
+  .hamburger.active span:nth-child(1) {
+    transform: translateY(8.5px) rotate(45deg);
+  }
+
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .hamburger.active span:nth-child(3) {
+    transform: translateY(-8.5px) rotate(-45deg);
+  }
+
+  /* Collapsible Mobile Nav Drawer */
+  .navbar ul {
+    display: flex;
+    position: fixed;
+    top: 54px;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #EDD8C3;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 1000;
+    border-bottom: 2px solid rgba(62, 45, 69, 0.15);
+    box-shadow: 0 8px 16px rgba(62, 45, 69, 0.12);
+    transition: max-height 0.35s ease, opacity 0.25s ease, padding 0.35s ease;
+  }
+
+  .navbar ul.active {
+    max-height: 340px;
+    opacity: 1;
+    pointer-events: auto;
+    padding: 12px 0 18px;
+  }
+
+  .navbar ul li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar a {
+    display: block;
+    padding: 10px 0;
+    font-size: 26px;
+    letter-spacing: 0.06em;
+  }
+
+  /* HEADINGS */
+  .heading {
+    font-size: 40px;
+    line-height: 44px;
+    margin: 4px 0 6px;
+  }
+
+  .sub-text {
+    font-size: 15px;
+    line-height: 21px;
+    margin-bottom: 20px;
+  }
+
+  /* SKETCHBOOK & PROJECT CARDS */
+  .sketch-row {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .card.small,
+  .card.wide {
+    width: 100%;
+    height: 210px;
+    margin: 0 auto 18px;
+  }
+
+  .sketch-row .card.small:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Show overlay cleanly on touch devices without requiring hover */
+  .overlay {
+    opacity: 1;
+    background: linear-gradient(
+      to top,
+      rgba(62, 45, 69, 0.9) 0%,
+      rgba(62, 45, 69, 0.52) 55%,
+      rgba(62, 45, 69, 0.12) 100%
+    );
+    padding: 18px 20px;
+  }
+
+  .card:active .overlay {
+    background-color: rgba(82, 65, 92, 0.85);
+  }
+
+  .card.small .overlay,
+  .card.wide .overlay {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .card.small .work-title,
+  .card.wide .work-title {
+    font-size: 28px;
+    margin-bottom: 8px;
+  }
+
+  .view-btn {
+    padding: 6px 22px;
+    font-size: 13px;
+    border-width: 1.5px;
+  }
+
+  .work-desc {
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  .section-break {
+    width: 90%;
+    height: 2.5px;
+    margin: 28px auto 24px;
+  }
+
+  /* FOOTER */
+  .social-links {
+    gap: 26px;
+    margin-bottom: 12px;
+  }
+
+  .social-links a {
+    font-size: 28px;
+  }
+
+  .footer p {
+    font-size: 13.5px;
+  }
+}
+
+/* ==========================================================================
+4. SMALL MOBILE PHONES (max-width: 390px)
+   ========================================================================== */
+@media screen and (max-width: 390px) {
+  body {
+    padding: 72px 16px 20px;
+  }
+
+  .heading {
+    font-size: 34px;
+    line-height: 38px;
+  }
+
+  .card.small,
+  .card.wide {
+    height: 190px;
+  }
+
+  .card.small .work-title,
+  .card.wide .work-title {
+    font-size: 24px;
+  }
+
+  .work-desc {
+    font-size: 13px;
+  }
+
+  .social-links {
+    gap: 22px;
+  }
+
+  .social-links a {
+    font-size: 24px;
+  }
+}
